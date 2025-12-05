@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+numpy
+python-dateutil
+requests
+pillow
+sqlite3-bro
